@@ -21,4 +21,4 @@
 		</ul>
 	</li>
 </ol>
-<p>You can find all available tokens here: <a target="_new" href="https://toomanytokens.com/index.html?system=pf">TooManyTokens.com</a>.</p>
+<p>You can find all available tokens here: <a target="_new" href="https://toomanytokens.com/index.html?system=dnd">TooManyTokens.com</a>.</p>
